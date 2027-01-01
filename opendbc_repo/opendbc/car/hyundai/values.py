@@ -733,6 +733,11 @@ class CAR(Platforms):
     [HyundaiCarDocs("Kia K4 (without HDA II) 2025-26", car_parts=CarParts.common([CarHarness.hyundai_a]))],
     CarSpecs(wheelbase=2.72, steerRatio=13.4),
   )
+  GENESIS_G70_2026 = HyundaiPlatformConfig(
+    [HyundaiCarDocs("Genesis G70 2026", "All", car_parts=CarParts.common([CarHarness.hyundai_l]))],
+    CarSpecs(wheelbase=2.83, steerRatio=14.84),
+    flags=HyundaiFlags.CHECKSUM_CRC8 | HyundaiFlags.CAMERA_SCC,
+  )
 
 
 class Buttons:
